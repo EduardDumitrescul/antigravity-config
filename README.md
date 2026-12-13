@@ -10,6 +10,7 @@ This repository uses an allowlist `.gitignore` so only portable customizations a
   - `skills/commit/` — Structured git commit workflow & template
   - `skills/create-skill/` — Skill scaffolding & refinement workflow
   - `skills/design-doc/` — One-page design doc workflow & template
+  - `skills/flashcards/` — Obsidian `flashcards-obsidian` card creation workflow & template
 - `rules/` — Global rules
 - `GEMINI.md` / `AGENTS.md` — Global instruction files (when present)
 
