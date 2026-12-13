@@ -37,10 +37,14 @@ flowchart LR
 
 **Verdict:** <1–2 sentences justifying the chosen option.>
 
-## 4. Risks, Limitations & Open Questions
+## 4. Risks & Limitations
 
 - **Risk / Limitation:** <Impact and mitigation.>
-- **Open Question:** <Decision still needed.>
+
+## 5. Open Questions
+
+- **Q1:** <Decision still needed?>
+  - **A1:** <Pending | Resolved: decision and brief rationale.>
 ````
 
 ## Example
@@ -82,8 +86,12 @@ flowchart LR
 
 **Verdict:** In-memory TTL delivers the biggest latency/RU win with zero operational overhead; revisit Redis only when running >3 horizontal replicas.
 
-## 4. Risks, Limitations & Open Questions
+## 4. Risks & Limitations
 
 - **Stale reads across replicas:** Bounded to 30 s TTL; acceptable for slow-changing schemas.
-- **Open Question:** Should `ontology://schema` resource bypass cache on explicit `?fresh=true`?
+
+## 5. Open Questions
+
+- **Q1:** Should `ontology://schema` bypass cache on explicit `?fresh=true`?
+  - **A1:** Pending.
 ````
