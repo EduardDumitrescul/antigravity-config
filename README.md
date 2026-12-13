@@ -6,7 +6,10 @@ Portable global customizations for Antigravity (`~/.gemini/config/`).
 
 This repository uses an allowlist `.gitignore` so only portable customizations are tracked (excluding machine-specific state, `config.json`, `mcp_config.json`, installed plugins/auth files, `projects/`, `sidecars/`, and `node_modules/`):
 
-- `skills/` — Global skills available across all workspaces (e.g., `skills/commit/SKILL.md`)
+- `skills/` — Global skills available across all workspaces:
+  - `skills/commit/` — Structured git commit workflow & template
+  - `skills/create-skill/` — Skill scaffolding & refinement workflow
+  - `skills/design-doc/` — One-page design doc workflow & template
 - `rules/` — Global rules
 - `GEMINI.md` / `AGENTS.md` — Global instruction files (when present)
 
