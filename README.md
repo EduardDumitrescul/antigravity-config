@@ -12,7 +12,7 @@ This repository uses an allowlist `.gitignore` so only portable customizations a
   - `skills/design-doc/` — One-page design doc workflow & template
   - `skills/flashcards/` — Obsidian `flashcards-obsidian` card creation workflow & template
 - `rules/` — Global rules
-- `GEMINI.md` / `AGENTS.md` — Global instruction files (when present)
+- `GEMINI.md` — Global always-on agent guidelines (e.g., continuous guideline refinement from live user feedback)
 
 ## Usage on a New Machine
 
