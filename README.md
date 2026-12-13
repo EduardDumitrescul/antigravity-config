@@ -12,6 +12,7 @@ This repository uses an allowlist `.gitignore` so only portable customizations a
   - `skills/create-skill/` — Skill scaffolding & refinement workflow
   - `skills/design-doc/` — One-page design doc workflow & template
   - `skills/flashcards/` — Obsidian `flashcards-obsidian` card creation workflow & template
+  - `skills/testing/` — Behavior-driven, DAMP testing standards & workflow
 - `rules/` — Global rules
 - `GEMINI.md` — Global always-on agent guidelines (e.g., continuous guideline refinement from live user feedback)
 
