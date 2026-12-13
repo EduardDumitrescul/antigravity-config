@@ -27,10 +27,13 @@ description: >-
 - **Respect tooling:** Follow the repository's configured formatter and linter (e.g., `ruff` for Python) instead of hand-formatting style.
 - **No dead code:** Remove unused imports, variables, commented-out blocks, and speculative abstractions (YAGNI).
 
+- **Review-fix loop:** Before presenting a code CL to the user, run an independent read-only review (via a fresh subagent using `code-review`, `coding`, and `testing` skills), fix all `[Blocker]` and `[Major]` findings, and re-review until no significant findings remain (up to 3 rounds).
+
 ## Workflow
 
-1. **Scope the CL:** Define the single logical unit to implement and its exact public interface before writing code.
+1. **Scope the CL:** Define the single logical unit to implement (~100–200 prod lines max) and its exact public interface before writing code.
 2. **Design boundaries:** Identify types/protocols, injected dependencies, and failure modes so modules stay decoupled and testable.
-3. **Implement top-down:** Write high-level orchestration first, then small focused helpers beneath it, keeping functions short and readable.
-4. **Self-audit:** Review the diff for long functions, deep nesting, hidden dependencies, silent error catches, or unnecessary comments.
-5. **Verify:** Run tests and linters/type checks before proposing a commit via the `commit` skill.
+3. **Implement top-down:** Write high-level orchestration first, then small focused helpers beneath it, plus behavior-matrix tests via the `testing` skill.
+4. **Verify tooling:** Run tests (`pytest`) and linters/formatters (`ruff`) until green.
+5. **Independent review loop:** Invoke a fresh read-only reviewer subagent (`code-review` + `coding` + `testing` skills); fix any `[Blocker]` / `[Major]` findings, re-run tests/lint, and repeat until zero significant comments remain (max 3 rounds).
+6. **Handoff for commit:** Present the pre-reviewed CL and proposed commit message via the `commit` skill and wait for explicit user approval.
