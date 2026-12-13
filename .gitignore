@@ -1,0 +1,24 @@
+# Ignore everything by default to avoid tracking secrets, auth tokens,
+# machine-specific state (config.json, projects/), node_modules, and sidecars.
+*
+
+# Repository metadata
+!.gitignore
+!README.md
+
+# Portable global Antigravity customizations
+!GEMINI.md
+!AGENTS.md
+
+!skills/
+!skills/**
+!rules/
+!rules/**
+
+# Always exclude common sensitive or OS-generated files inside tracked folders
+**/.DS_Store
+**/Thumbs.db
+**/.env
+**/.env.*
+**/node_modules/
+**/__pycache__/
