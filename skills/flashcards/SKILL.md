@@ -19,6 +19,7 @@ description: >-
 - **Strictly atomic:** Test **one** fact, mechanism, or trade-off per card — never combine two concepts or ask multi-part "and" questions; split multi-concept answers into separate cards, and pair list overview cards (e.g., 3 layers) with 1 dedicated card per item.
 - **Ultra-short answers:** Keep answers to **1 crisp sentence** (~15–20 words max); use a tiny 2–3 item bullet list only for an irreducible set, with **bold** key terms.
 - **Count hints:** When recalling an irreducible set of *N* items, include `(N)` in the question (e.g., `What are the three ... (3)? #card`).
+- **No rote lists:** Never ask "name N examples/use cases"; test the underlying **why/when** trade-off or decision rule instead (mentioning examples parenthetically).
 - **No vendor trivia:** Omit "Cloud X equivalent of Cloud Y" mapping cards unless explicitly requested.
 - **Use wikilinks:** Connect related concepts with Obsidian `[[Note Name]]` or `[[Note Name|alias]]` links when matching notes exist in `System Design/`.
 - **No duplicates:** Read the target note before drafting to avoid repeating existing questions.
