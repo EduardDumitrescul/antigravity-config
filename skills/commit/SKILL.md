@@ -25,6 +25,7 @@ description: >-
 - **Sensitive files:** Exclude `.env`, credentials, secrets, caches, build artifacts, logs, and unintended large binaries by default, and warn the user if present.
 - **Diff hygiene:** Flag accidental hardcoded tokens/keys or leftover debug statements (`console.log`, `print`, temporary `TODO`s) before committing.
 - **User confirmation:** Always present the exact file list and full proposed commit message and wait for approval before running `git commit`; when splitting into multiple commits, present the full batch together for single-reply approval.
+- **Batch approval:** When proposing edits that require confirmation (e.g., flashcards, guideline updates, docs, notes), include the exact file list and proposed commit message in the same response so the user can approve both in one round-trip.
 - **Explicit staging:** Stage only approved files explicitly (`git add <file1> <file2> ...`); avoid blind `git add -A`.
 - **Safe multiline:** Pass multi-line messages via `git commit -F -` (stdin) or a temporary message file so shells (especially Windows PowerShell) do not expand `$variables` or mangle quotes/backticks.
 - **No push:** Never run `git push` unless explicitly requested.
