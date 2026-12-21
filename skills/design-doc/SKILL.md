@@ -15,6 +15,7 @@ description: >-
 - **Strict one-pager:** Keep the primary design doc concise (~80–120 lines max) so a reviewer can grasp the full design in one read.
 - **Single responsibility:** Apply SRP to docs — each document should own one cohesive topic that stands on its own; extract a separate doc only when a component has its own independent purpose or lifecycle (e.g., shared schema, API contract, benchmark), and keep supporting diagrams inline.
 - **Iterative drafting:** Draft and review one document at a time — finalize the primary design doc before authoring standalone sibling specs so the user never reviews multiple docs at once.
+- **Atomic ADRs:** Store Architecture Decision Records as individual files under `docs/adr/` (with a short `docs/adr/README.md` index) and review/LGTM each ADR one at a time instead of bundling multiple decisions into one document.
 - **No broken links:** Only link to documents that already exist and are committed; wire up cross-links as each new doc is reviewed and added.
 - **Status lifecycle:** Maintain a `Status:` header (`Draft` → `Review` → `Approved`, or `Superseded` with a link to the replacement) so readers know whether a doc is current.
 - **Explicit non-goals:** Always list Non-Goals alongside Goals to prevent scope creep.

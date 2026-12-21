@@ -7,7 +7,7 @@ description: >-
   unless explicitly requested.
 ---
 
-# Git Commit
+# Git Commit 
 
 ## Rules
 
