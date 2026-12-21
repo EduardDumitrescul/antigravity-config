@@ -1,10 +1,12 @@
 ---
 name: flashcards
 description: >-
-  Use this skill when the user asks to create, draft, or add flashcards to
-  their Obsidian System Design vault (synced to Anki via flashcards-obsidian).
-  Matches vault conventions, avoids duplicates, protects Anki sync metadata,
-  and previews cards for confirmation before writing.
+  Use this skill whenever creating, drafting, adding, or proactively
+  suggesting flashcards for the Obsidian System Design / AI vault (synced
+  to Anki via flashcards-obsidian) as new core concepts arise. Matches
+  vault conventions, avoids duplicates, protects Anki sync metadata, and
+  prints full cards with target paths and commit message for approval
+  before writing.
 ---
 
 # Obsidian Flashcards
@@ -24,7 +26,7 @@ description: >-
 - **Use wikilinks:** Connect related concepts with Obsidian `[[Note Name]]` or `[[Note Name|alias]]` links when matching notes exist in `System Design/`.
 - **No duplicates:** Read the target note before drafting to avoid repeating existing questions.
 - **Core coverage:** Cover every core concept, mechanism, trade-off, and failure mode of the topic without skipping fundamentals; omit only trivia and redundant paraphrases.
-- **User confirmation:** Always preview the target file path(s) and exact cards and wait for approval before writing to the vault.
+- **Proactive batch proposal:** Whenever new core concepts, fundamentals, mechanisms, or trade-offs arise, proactively draft and print the full atomic cards, target vault path(s), and proposed vault commit message in the same response — always wait for approval before writing to the vault or committing.
 
 ## Workflow
 
