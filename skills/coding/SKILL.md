@@ -12,7 +12,7 @@ description: >-
 
 ## Rules
 
-- **Atomic CLs:** Slice work vertically into end-to-end CLs targeting **~50 prod lines max** (one small behavior + tests); land an end-to-end skeleton first with explicit `TODO`s for deferred pieces, and never mix refactors with new features.
+- **Atomic CLs:** Slice work vertically into end-to-end CLs targeting **~50 prod lines max** (one small behavior + tests); never mix refactors with new features, and never pre-declare speculative configs, schemas, or unused dependencies before the vertical slice that uses them.
 - **SRP modules:** Give every class and module one clear responsibility; split only along genuine boundaries.
 - **Focused methods:** Keep functions short, single-purpose, and low in nesting; use early returns to flatten control flow.
 - **Story-like flow:** Organize code top-down (public API and high-level orchestration first, lower-level helpers below) with expressive names so it reads like a story.
