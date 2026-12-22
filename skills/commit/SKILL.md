@@ -14,6 +14,7 @@ description: >-
 - **Subject line:** Use a capitalized imperative verb (e.g., `Add`, `Update`, `Fix`, `Remove`, `Refactor`), max 72 characters, no trailing period, followed by an empty line.
 - **Line wrapping:** Wrap body paragraphs at 72 characters (links and URLs may exceed 72 characters).
 - **Why paragraph:** Required; explain motivation and context for the change.
+- **Final-state description:** Describe the final state of the change itself — never narrate review-comment history or back-and-forth edits.
 - **How paragraph:** Optional; briefly describe the high-level approach without explaining code line by line.
 - **Quirks paragraph:** Optional; concisely note caveats, trade-offs, or edge cases if any exist.
 - **Testing section:** Under `Testing:`, list added or touched test methods tagged in square brackets with `[added]`, `[modified]`, `[parameterized]`, and/or `[removed]`; if no tests were touched, write `N/A (<brief reason>)` or list manual verification.
