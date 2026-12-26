@@ -14,7 +14,7 @@ description: >-
 ## Rules
 
 - **Vault location:** Target `C:\Users\dumit\Documents\obsidian-vault\<Domain>\` (e.g., `System Design/` for distributed systems, databases, cloud & data; `AI/` for LLMs, agents, memory, RAG, MCP, evals) so `folderBasedDecks` maps each folder to its Anki deck. Append to an existing concept note when the topic matches, or create a focused evergreen concept note.
-- **Cohesive notes:** Group closely related sub-concepts under one general concept note (~3–10 cards, e.g., `Access Control.md` for RBAC + ACL, `Data Workloads (OLTP & OLAP).md`); avoid both 1-card micro-files and unrelated mega-notes, and expand acronyms in titles so filenames are self-explanatory.
+- **Atomic concept notes:** One distinct concept per note (atomic/Zettelkasten style), even if a note holds only 1–2 cards; expand acronyms in titles so filenames are self-explanatory, and move matching `q-xxxx` YAML frontmatter entries alongside cards whenever splitting or moving them between files.
 - **Card syntax:** Place cards under `## Flashcards` using H6 headings tagged with `#card` (`###### <Question>? #card`) followed immediately by a concise answer.
 - **Protect sync metadata:** Never edit or delete existing `flashcards:` YAML frontmatter or `^q-xxxx` block anchors, and never manually invent `^q-xxxx` IDs (`flashcards-obsidian` generates them on sync).
 - **Define first:** Always open a concept note with a `"What is X?"` definition card before testing mechanisms, trade-offs, or comparisons; never rely on undefined jargon.
