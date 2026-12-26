@@ -14,6 +14,7 @@ description: >-
 
 - **Test behavior:** Assert observable outputs and public contracts, never private methods or internal implementation details.
 - **Mirror layout:** Mirror the `src/` package layout 1-to-1 under `tests/` (e.g., `src/pkg/mod/foo.py` ↔ `tests/mod/test_foo.py`).
+- **Stable test names:** Name test files after the module under test (e.g., `test_cli.py`), never temporary suffixes like `test_cli_skeleton.py`.
 - **Behavior matrix:** Systematically cover the full input/state matrix — happy paths, boundaries, empty/null inputs, concurrency/state transitions, and failure paths.
 - **Parameterized cases:** Use parameterized tests (`@pytest.mark.parametrize` in Python) for table-driven variations and boundary conditions instead of copy-pasting near-identical tests.
 - **DAMP over DRY:** Favor *Descriptive And Meaningful Phrases* over clever abstractions — each test must read cleanly top-to-bottom without jumping through shared helper indirection.

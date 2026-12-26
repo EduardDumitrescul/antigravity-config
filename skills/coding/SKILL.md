@@ -13,6 +13,7 @@ description: >-
 ## Rules
 
 - **Atomic CLs:** Slice work vertically into end-to-end CLs targeting **~50 prod lines max** (one small behavior + tests); never mix refactors with new features, and never pre-declare speculative configs, schemas, or unused dependencies before the vertical slice that uses them.
+- **Skeleton first, then TODOs:** Wire the thin end-to-end pipeline skeleton with explicit `TODO`s first, then tackle one `TODO` per small CL instead of building isolated helpers or bundling multiple implementations up front.
 - **SRP modules:** Give every class and module one clear responsibility; split only along genuine boundaries.
 - **Separate contracts:** Keep interfaces and shared data types in their own contract file, separate from the implementations that use them.
 - **No sibling coupling:** Place helpers shared across sibling modules in a neutral shared module rather than importing from another sibling.
