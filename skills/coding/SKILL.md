@@ -26,7 +26,7 @@ description: >-
 - **Named constants:** Replace non-obvious magic literals and thresholds with clearly named constants at module or config boundaries.
 - **Separate static data:** Store static seed catalogs, fixtures, and lookup tables in data files (JSON/YAML/CSV) rather than hardcoding large literals in code.
 - **Fail fast:** Validate inputs at boundaries and raise clear, contextual errors; never silently swallow exceptions or return ambiguous fallbacks.
-- **Docstrings:** Always add concise docstrings on public classes, functions, and methods, and on non-trivial private helpers; skip docstrings on trivial one-line helpers.
+- **Docstrings:** Always add concise docstrings on public classes, functions, and methods, and on non-trivial private methods/helpers explaining both **what** they do and **why** (skip only truly trivial one-liners).
 - **Why-only comments:** Keep inline comments minimal — explain *why* a non-obvious constraint or trade-off exists, never narrate *what* the code does.
 - **Respect tooling:** Follow the repository's configured formatter and linter (e.g., `ruff` for Python) instead of hand-formatting style.
 - **No dead code:** Remove unused imports, variables, commented-out blocks, and speculative abstractions (YAGNI).
